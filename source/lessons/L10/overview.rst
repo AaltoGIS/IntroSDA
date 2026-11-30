@@ -18,7 +18,7 @@ Lesson videos
         :width: 500px
         :align: left
 
-.. admonition:: Lesson 10.2 - - Machine Learning & GeoAI approaches for spatial data analysis (Part 2)
+.. admonition:: Lesson 10.2 - Machine Learning & GeoAI approaches for spatial data analysis (Part 2)
 
     Aalto University students can access the video by clicking the image below (requires login):
 

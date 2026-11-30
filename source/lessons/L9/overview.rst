@@ -18,9 +18,11 @@ Lesson videos
         :width: 500px
         :align: left
 
-.. .. admonition:: Lesson 9.2 - Visual analytics
+.. admonition:: Lesson 9.2 - Visual analytics
+
     Aalto University students can access the video by clicking the image below (requires login):
+
     .. figure:: img/Lesson9.2.png
-        :target: https://aalto.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=163d563d-efec-4b2e-91ee-b39b00b96a9a
+        :target: https://aalto.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c93bbecf-cc3b-4134-b210-b50700ba3ef8
         :width: 500px
         :align: left

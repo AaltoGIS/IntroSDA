@@ -1,7 +1,7 @@
 Exercise 5
 ==========
 
-**Due date:** Please complete this exercise by **Thursday 3rd December**.
+**Due date:** Please complete this exercise by **Friday 11th December**.
 
 .. admonition:: Exercise 5 - Start your assignment
 
@@ -11,4 +11,3 @@ Exercise 5
 
 You can also take a look at the open course copy of |exercise-5-repo| (does not require logging in).
 Note that you should not try to make changes to this copy of the exercise, but rather only to the copy available via Classroom50.
-
