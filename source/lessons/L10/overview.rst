@@ -23,7 +23,7 @@ Lesson videos
     Aalto University students can access the video by clicking the image below (requires login):
 
     .. figure:: img/Lesson10.2.png
-        :target: https://aalto.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3f8970de-a368-4b2e-a238-b3a200bad7f5
+        :target: https://aalto.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a7246021-1593-4ee2-b687-b50e00b95453
         :width: 500px
         :align: left
 
